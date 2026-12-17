@@ -1,6 +1,6 @@
 /* Versioned offline shell + persistent cache of online artwork. */
 'use strict';
-const SHELL='dori-lab-shell-v1';
+const SHELL='dori-lab-shell-v2';
 const ART='dori-lab-art-v1';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
